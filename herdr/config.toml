@@ -1,0 +1,30 @@
+onboarding = false
+
+[ui]
+status_indicators = "symbols"
+
+[ui.sidebar.agents]
+# Second line shows the pane name before the agent, e.g. "reviewer · claude".
+rows = [["state_icon", "machine", "workspace", "tab"], ["pane", "agent"]]
+
+[ui.toast]
+delivery = "herdr"
+
+[theme]
+name = "gruvbox"
+auto_switch = false
+
+# Broadcast one line to every pane: current workspace, then all workspaces.
+[[keys.command]]
+key = "prefix+shift+e"
+type = "popup"
+command = "~/.config/herdr/broadcast.sh"
+width = "70%"
+height = 5
+
+[[keys.command]]
+key = "prefix+shift+a"
+type = "popup"
+command = "~/.config/herdr/broadcast.sh all"
+width = "70%"
+height = 5
