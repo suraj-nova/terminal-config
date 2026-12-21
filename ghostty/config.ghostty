@@ -1,0 +1,2 @@
+# Pin task-list symbols to Menlo so they never fall back to a dingbat font.
+font-codepoint-map = U+25FB-U+25FE,U+2714=Menlo

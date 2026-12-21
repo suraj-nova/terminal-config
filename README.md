@@ -21,4 +21,6 @@ herdr is a terminal multiplexer for coding agents. Files go to `~/.config/herdr/
 
 ## Ghostty
 
-Not configured yet: Ghostty runs on its defaults. Add `ghostty/config` here when there is one (macOS path: `~/Library/Application Support/com.mitchellh.ghostty/config.ghostty`).
+`ghostty/config.ghostty` goes to `~/Library/Application Support/com.mitchellh.ghostty/config.ghostty` on macOS, `~/.config/ghostty/config` elsewhere. Restart Ghostty after installing.
+
+- `font-codepoint-map`: draws ◻ ◼ ◽ ◾ ✔ with Menlo. Without it, the Claude Code task list inside herdr sometimes showed bars instead of boxes and "4" instead of ✔ (a symbol font was picked as fallback).
